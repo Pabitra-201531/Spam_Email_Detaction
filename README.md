@@ -228,7 +228,7 @@ Spam-Email-Detection/
 
 ## 👩‍💻 Author
 
-Aparna
+Aparna Priyadarsini Moharana
 
 AI/ML Intern
 
